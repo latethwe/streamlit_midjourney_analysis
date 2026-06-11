@@ -1,0 +1,150 @@
+{
+  "messages_total": 268423,
+  "event_counts": {
+    "grid": 145823,
+    "upscale": 102301,
+    "no_attachment": 18290,
+    "other": 1995,
+    "reroll": 14
+  },
+  "image_events": 248124,
+  "top_aspect_ratios": {
+    "1:1": 133927,
+    "7:4": 34319,
+    "2:3": 15555,
+    "4:7": 14903,
+    "4:5": 8930,
+    "2:1": 7155,
+    "3:2": 6159,
+    "1:2": 4257,
+    "5:2": 2837,
+    "5:4": 2805
+  },
+  "top_animals_strict": [
+    [
+      "cat",
+      3473
+    ],
+    [
+      "bird",
+      927
+    ],
+    [
+      "dog",
+      780
+    ],
+    [
+      "fish",
+      611
+    ],
+    [
+      "horse",
+      540
+    ],
+    [
+      "bat",
+      537
+    ],
+    [
+      "spider",
+      502
+    ],
+    [
+      "whale",
+      475
+    ],
+    [
+      "bear",
+      457
+    ],
+    [
+      "gorilla",
+      396
+    ]
+  ],
+  "top_animals_broad": [
+    [
+      "cat",
+      3473
+    ],
+    [
+      "dragon",
+      1990
+    ],
+    [
+      "bird",
+      927
+    ],
+    [
+      "dog",
+      780
+    ],
+    [
+      "fish",
+      611
+    ],
+    [
+      "horse",
+      540
+    ],
+    [
+      "bat",
+      537
+    ],
+    [
+      "spider",
+      502
+    ],
+    [
+      "whale",
+      475
+    ],
+    [
+      "bear",
+      457
+    ]
+  ],
+  "successful_sessions_observed": 20000,
+  "successful_users_observed": 1279,
+  "first_try_sessions": 11791,
+  "first_try_users": 958,
+  "first_try_session_share": 0.58955,
+  "avg_attempts_to_success": 2.13665,
+  "median_attempts_to_success": 1.0,
+  "attempt_distribution_head": {
+    "1": 11791,
+    "2": 3766,
+    "3": 1826,
+    "4": 959,
+    "5": 510,
+    "6": 330,
+    "7": 220,
+    "8": 138,
+    "9": 100,
+    "10": 73,
+    "11": 50,
+    "12": 29
+  },
+  "feature_comparison": {
+    "first_try_or_low_change": {
+      "sessions": 11791.0,
+      "avg_attempts": 1.0,
+      "avg_prompt_change": 0.0,
+      "avg_prompt_len_words": 15.8479,
+      "uses_ar_rate": 0.2629,
+      "uses_image_ref_rate": 0.0,
+      "uses_style_words_rate": 0.2828,
+      "uses_negative_weight_rate": 0.0461
+    },
+    "many_changes_4plus": {
+      "sessions": 2617.0,
+      "avg_attempts": 6.8521,
+      "avg_prompt_change": 0.0917,
+      "avg_prompt_len_words": 19.7207,
+      "uses_ar_rate": 0.3172,
+      "uses_image_ref_rate": 0.0,
+      "uses_style_words_rate": 0.3802,
+      "uses_negative_weight_rate": 0.0432
+    }
+  }
+}
